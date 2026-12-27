@@ -9,8 +9,8 @@ Splatchat's MCP server is Streamable HTTP at `https://mcp.splatchat.com/mcp`. Do
 
 ## Install and sign in
 
-1. Install **Splatchat** from the Cursor Marketplace, or use the Add to Cursor button at [splatchat.com/docs/mcp](https://splatchat.com/docs/mcp#cursor).
-2. The first time a Splatchat tool runs, Cursor opens splatchat.com. Sign in, check the access it asks for and choose Allow.
+1. Use the Add to Cursor button at [splatchat.com/docs/mcp](https://splatchat.com/docs/mcp#cursor), or add [this repository](https://github.com/splatchatdotcom/splatchat-cursor) as a plugin.
+2. The first time a Splatchat tool runs, Cursor opens splatchat.com. Sign in, check the access it asks for and choose Connect.
 3. To disconnect, open [Workspace](https://splatchat.com/workspace?tab=keys) and choose Disconnect next to Cursor under Connected apps.
 
 A sign-in gives the `characters`, `sessions` and `memory` scopes (the user's characters, chat and memory) unless the app asks for more. Other tools, such as knowledge bases and meetings, need their own scopes: the app can ask for them at sign-in, or the user can use an API key. The user creates one in [Workspace](https://splatchat.com/workspace?tab=keys) with the scopes the job needs, and Cursor sends it as `Authorization: Bearer pk_…` in the `splatchat` server's `headers`.

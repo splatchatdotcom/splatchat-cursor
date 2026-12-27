@@ -9,7 +9,7 @@ The [Splatchat](https://splatchat.com) plugin for Cursor, and an install link fo
    - **Kiro:** choose Add to Kiro. It adds the MCP server only, without the skills below.
 
      [![Add to Kiro](https://kiro.dev/images/add-to-kiro.svg)](https://kiro.dev/launch/mcp/add?name=splatchat&config=%7B%22url%22%3A%22https%3A%2F%2Fmcp.splatchat.com%2Fmcp%22%7D)
-2. When your editor opens splatchat.com, sign in, check the access it asks for and choose Allow.
+2. When your editor opens splatchat.com, sign in, check the access it asks for and choose Connect.
 
 To disconnect, open [Workspace](https://splatchat.com/workspace?tab=keys) and choose Disconnect next to your editor under Connected apps.
 
