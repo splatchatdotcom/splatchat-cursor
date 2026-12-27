@@ -40,5 +40,5 @@ A default sign-in covers the first three rows. The rest need that scope, asked f
 ## Rules
 
 - Ask the user before meetings, broadcasts, clips and X posts: they spend credits or reach other people.
-- Characters say they are an AI in meetings, broadcasts and posts. Don't try to hide that.
+- Characters say they are an AI in meetings and posts. Don't try to hide that.
 - For meetings, use `splatchat-meeting-bot`.
