@@ -1,6 +1,6 @@
 ---
 name: splatchat-meeting-bot
-description: Send a Splatchat character into a video meeting (Microsoft Teams, Jitsi and others) as a talking participant. Use when launching a meeting bot, checking avatar_ready, or collecting the recording, notes and deliverables.
+description: Send a Splatchat character into a video meeting (Google Meet, Microsoft Teams, Jitsi and others) as a talking participant. Use when launching a meeting bot, checking avatar_ready, or collecting the recording, notes and deliverables.
 ---
 
 # Splatchat meeting bot
@@ -20,8 +20,8 @@ Needs scopes `characters` and `bots`. A default sign-in doesn't include `bots`: 
 
 Call `join_meeting` with the character id and the meeting link.
 
-- Microsoft Teams and Jitsi work best. Webex, Whereby, Daily, RingCentral Video and GoToMeeting usually work.
-- Google Meet and Zoom joins aren't open yet.
+- Google Meet, Microsoft Teams and Jitsi work best. Webex, Whereby, Daily, RingCentral Video and GoToMeeting usually work.
+- Zoom joins aren't open yet.
 
 Roles:
 

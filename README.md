@@ -1,11 +1,12 @@
-# Splatchat for Cursor and Kiro
+# Splatchat for Cursor, Grok Build and Kiro
 
-The [Splatchat](https://splatchat.com) plugin for Cursor, and an install link for Kiro. Splatchat characters are AI characters with a face, a voice and a personality. Once you sign in, your editor's agent can find your characters, chat with them and manage what they remember. With more scopes, or a Splatchat API key, it can also manage knowledge bases, send characters into video meetings, and run their broadcasts, clips, website widgets and X accounts.
+The [Splatchat](https://splatchat.com) plugin for Cursor and Grok Build, and an install link for Kiro. Splatchat characters are AI characters with a face, a voice and a personality. Once you sign in, your editor's agent can find your characters, chat with them and manage what they remember. With more scopes, or a Splatchat API key, it can also manage knowledge bases, send characters into video meetings, and run their broadcasts, clips, website widgets and X accounts.
 
 ## Install
 
 1. Add Splatchat to your editor:
    - **Cursor:** add this repository as a plugin.
+   - **Grok Build:** run `grok plugin install splatchatdotcom/splatchat-cursor --trust`.
    - **Kiro:** choose Add to Kiro. It adds the MCP server only, without the skills below.
 
      [![Add to Kiro](https://kiro.dev/images/add-to-kiro.svg)](https://kiro.dev/launch/mcp/add?name=splatchat&config=%7B%22url%22%3A%22https%3A%2F%2Fmcp.splatchat.com%2Fmcp%22%7D)
@@ -34,7 +35,7 @@ To disconnect, open [Workspace](https://splatchat.com/workspace?tab=keys) and ch
 
 A sign-in gives the `characters`, `sessions` and `memory` scopes unless the app asks for more. For the other tools, create an API key in [Workspace](https://splatchat.com/workspace?tab=keys) with the scopes you need and send it as `Authorization: Bearer pk_…` in the server's `headers`.
 
-## Skills (Cursor)
+## Skills (Cursor and Grok Build)
 
 - `splatchat-connect`: install, sign in, check the connection and pick scopes.
 - `splatchat-meeting-bot`: send an `avatar_ready` character into a video meeting and collect the notes (needs an API key with `bots`).

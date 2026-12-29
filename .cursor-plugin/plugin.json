@@ -1,7 +1,7 @@
 {
   "name": "splatchat",
   "displayName": "Splatchat",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "description": "Chat with your Splatchat AI characters and manage what they remember. Sign in with your Splatchat account. Knowledge bases, meeting bots and the other tools need their own scopes or a Splatchat API key.",
   "author": {
     "name": "Splatchat",
