@@ -7,7 +7,8 @@ alwaysApply: false
 
 - The server is `https://mcp.splatchat.com/mcp`. The app signs in to Splatchat the first time a tool runs.
 - Never write a Splatchat API key into a file in this repo.
-- Ask the user before `join_meeting`, `start_broadcast`, `create_clip` or any `x_post`, `x_reply`, `x_quote` or `x_send_dm`. They spend credits or reach other people.
+- Ask the user before `join_meeting`, `start_broadcast`, `create_clip`, `make_phone_call` or any `x_post`, `x_reply`, `x_quote` or `x_send_dm`. They spend credits or reach other people.
 - A meeting bot needs a character with `avatar_ready`.
-- Characters join meetings as `Name (AI)` and say they are an AI. Don't hide that.
+- Chats and meetings use the user's Splatchat credits.
+- Characters join meetings under a name that says AI, and say they are an AI. Don't hide that. In Google Meet the guest is called `Splatchat AI`. In other meetings it has the character's name and an AI label, such as `Name (AI)` or, in Teams, `Name - AI`.
 - Use the `splatchat-connect` and `splatchat-meeting-bot` skills for those jobs.
